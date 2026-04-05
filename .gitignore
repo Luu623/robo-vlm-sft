@@ -1,0 +1,12 @@
+# Data
+data/images/
+data/*.json
+
+# OS
+.DS_Store
+__pycache__/
+*.pyc
+
+# IDE
+.vscode/
+.idea/
